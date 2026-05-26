@@ -1,0 +1,29 @@
+[
+  {
+    "reservation_id": "RES-48E9CB91",
+    "guest": {
+      "guest_id": "4909CBC5",
+      "name": "Sampath Reddy",
+      "email": "sampathkondu1@gmail.com",
+      "phone": "+918309406980",
+      "created_at": "2026-05-26T10:47:26.372315"
+    },
+    "room_number": "201",
+    "check_in": "2026-05-29",
+    "check_out": "2026-05-30",
+    "guests_count": 2,
+    "status": "Checked In",
+    "payment": {
+      "payment_id": "PAY-5897C9BD",
+      "reservation_id": "RES-48E9CB91",
+      "amount": 4500,
+      "method": "UPI",
+      "status": "Completed",
+      "timestamp": "2026-05-26T10:47:26.377004",
+      "transaction_ref": "TXN-C6B3825D-F"
+    },
+    "created_at": "2026-05-26T10:47:26.376927",
+    "nights": 1,
+    "total_amount": 4500
+  }
+]
